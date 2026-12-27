@@ -1,0 +1,9 @@
+.venv/
+pokemon-showdown/
+runs/
+__pycache__/
+*.pyc
+teams/*.txt
+!teams/README.txt
+
+Alakazam-*-Logs.zip

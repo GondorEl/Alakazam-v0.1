@@ -1,0 +1,5 @@
+Alakazam 0.4.0 (requires 0.3.4 and previous updates)
+Extract into the existing Alakazam project root; replace supplied files only.
+New agent: preview. It inherits mega's battle policy and overrides team preview in Champions VGC only. Scores all four-of-six lineups and unordered two-lead combinations using visible opposing species, own known moves, approximate matchup, bulk, Speed and optional own Mega projections. Preferred Mega is a preview recommendation, not enforced. No opponent team-file access. Weights are experimental. Missing/incompatible preview data triggers a logged inherited preview fallback. Logs: preview.jsonl / opponent-preview.jsonl. No dependency or server changes.
+Verify: .venv\Scripts\python.exe -m unittest discover -s tests -v
+129 unit/mock tests passed locally; real poke-env/Showdown integration not tested here.
